@@ -51,7 +51,7 @@ themeToggle.addEventListener("click", () => {
 
 const el = document.getElementById("glitch-text");
 const ORIGINAL = "Reman";
-const GLITCH_WORD = "goat";
+const GLITCH_WORD = "entrepreneur";
 const GLITCH_DURATION = 90; // 1 second
 const CYCLE_INTERVAL = 5000; // 3 seconds apart
 
